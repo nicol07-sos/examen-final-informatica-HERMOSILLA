@@ -1,6 +1,6 @@
 # Datos del estudiante
 
-- **Apellido y nombre:**
-- **Tecnicatura:** (Higiene y Seguridad / Comercio Exterior / Marketing Digital / Seguros / Administración de Empresas)
-- **Cohorte / turno:**
-- **Fecha:**
+- **Apellido y nombre:Hermosilla Nicol Abigail**
+- **Tecnicatura:**Marketing Digital
+- **Cohorte / turno: INTENSIVO**
+- **Fecha: 15/12/2026**
